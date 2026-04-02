@@ -2,7 +2,6 @@
 #define	__DS18B20_H
 
 #include "main.h"
-#include "delay.h"
 
 #define HIGH  GPIO_PIN_SET
 #define LOW   GPIO_PIN_RESET
