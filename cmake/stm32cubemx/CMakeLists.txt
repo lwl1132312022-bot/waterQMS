@@ -28,16 +28,6 @@ set(MX_Application_Src
     ${CMAKE_SOURCE_DIR}/Core/Src/stm32f1xx_hal_msp.c
     ${CMAKE_SOURCE_DIR}/Core/Src/sysmem.c
     ${CMAKE_SOURCE_DIR}/Core/Src/syscalls.c
-	${CMAKE_SOURCE_DIR}/Core/Src/ds18b20.c
-	${CMAKE_SOURCE_DIR}/Core/Src/delay.c
-    ${CMAKE_SOURCE_DIR}/Core/Src/app/app_waterqms.c
-    ${CMAKE_SOURCE_DIR}/Core/Src/sensors/sensor_temp_ds18b20.c
-    ${CMAKE_SOURCE_DIR}/Core/Src/sensors/sensor_tds_ph.c
-    ${CMAKE_SOURCE_DIR}/Core/Src/sensors/sensor_turbidity.c
-    ${CMAKE_SOURCE_DIR}/Core/Src/services/water_quality_service.c
-    ${CMAKE_SOURCE_DIR}/Core/Src/utils/adc_helper.c
-    ${CMAKE_SOURCE_DIR}/Core/Src/utils/filter.c
-    ${CMAKE_SOURCE_DIR}/Core/Src/utils/water_math.c
     ${CMAKE_SOURCE_DIR}/startup_stm32f103xe.s
 )
 

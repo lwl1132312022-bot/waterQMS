@@ -47,7 +47,16 @@ target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
 
 # Add sources to executable
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
-    # Add user sources here
+    Core/Src/ds18b20.c
+    Core/Src/delay.c
+    Core/Src/app/app_waterqms.c
+    Core/Src/sensors/sensor_temp_ds18b20.c
+    Core/Src/sensors/sensor_tds_ph.c
+    Core/Src/sensors/sensor_turbidity.c
+    Core/Src/services/water_quality_service.c
+    Core/Src/utils/adc_helper.c
+    Core/Src/utils/filter.c
+    Core/Src/utils/water_math.c
 )
 
 # Add include paths
