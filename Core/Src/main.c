@@ -19,6 +19,7 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "adc.h"
+#include "delay.h"
 #include "tim.h"
 #include "usart.h"
 #include "gpio.h"
@@ -211,6 +212,7 @@ int main(void)
   MX_TIM3_Init();
   /* USER CODE BEGIN 2 */
   HAL_Delay(100);
+  delay_init(); // 初始化 DWT 计数器，提供微秒级延时功能
 
   HAL_ADCEx_Calibration_Start(&hadc1);
   HAL_ADCEx_Calibration_Start(&hadc2);
