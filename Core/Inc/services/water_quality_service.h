@@ -22,4 +22,10 @@ void WaterQualityService_BuildReport(char *out_buf, size_t out_len,
                                      const TdsPhSensorState *tds_ph,
                                      const TurbiditySensorState *turb);
 
+void WaterQualityService_BuildKeyValueReport(char *out_buf, size_t out_len,
+                                             const WaterDisplayState *display,
+                                             const TempSensorState *temp,
+                                             const TdsPhSensorState *tds_ph,
+                                             const TurbiditySensorState *turb);
+
 #endif

@@ -120,3 +120,33 @@ void WaterQualityService_BuildReport(char *out_buf, size_t out_len,
              turb_str,
              water_quality);
 }
+
+void WaterQualityService_BuildKeyValueReport(char *out_buf, size_t out_len,
+                                             const WaterDisplayState *display,
+                                             const TempSensorState *temp,
+                                             const TdsPhSensorState *tds_ph,
+                                             const TurbiditySensorState *turb)
+{
+    uint32_t turb_state;
+    float turb_ntu;
+
+    if (turb->turbidity_compensated_x10 < 50U) {
+        turb_state = 1U;
+    } else if (turb->turbidity_compensated_x10 < 100U) {
+        turb_state = 2U;
+    } else if (turb->turbidity_compensated_x10 < 300U) {
+        turb_state = 3U;
+    } else {
+        turb_state = 4U;
+    }
+
+    turb_ntu = (float)turb->turbidity_compensated_x10 / 10.0f;
+
+    snprintf(out_buf, out_len,
+             "PH=%.2f,TDS=%.0f,Temperature=%.1f,Turbidity=%.1f,Turbidity_state=%lu",
+             display->ph_display,
+             display->tds_display,
+             display->temp_display,
+             turb_ntu,
+             (unsigned long)turb_state);
+}

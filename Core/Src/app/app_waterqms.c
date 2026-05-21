@@ -26,6 +26,7 @@ static uint32_t g_t_output;
 static uint32_t g_t_temp;
 
 static char g_uart_tx_buf[256];
+static char g_kv_buf[128];
 
 void App_WaterQms_Init(void)
 {
@@ -92,5 +93,9 @@ void App_WaterQms_Process(void)
         WaterQualityService_BuildReport(g_uart_tx_buf, sizeof(g_uart_tx_buf),
                                         &g_display, &g_temp, &g_tds_ph, &g_turb);
         HAL_UART_Transmit(&huart1, (uint8_t *)g_uart_tx_buf, strlen(g_uart_tx_buf), 100);
+
+        WaterQualityService_BuildKeyValueReport(g_kv_buf, sizeof(g_kv_buf),
+                                                &g_display, &g_temp, &g_tds_ph, &g_turb);
+        HAL_UART_Transmit(&huart3, (uint8_t *)g_kv_buf, strlen(g_kv_buf), 100);
     }
 }
