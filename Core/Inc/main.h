@@ -57,6 +57,8 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define RST_4G_Pin GPIO_PIN_15
+#define RST_4G_GPIO_Port GPIOC
 
 /* USER CODE BEGIN Private defines */
 
