@@ -1,0 +1,104 @@
+{
+  "version": "1.0",
+  "profile": {
+    "industryId": "11",
+    "sceneId": "36",
+    "categoryId": "14",
+    "productId": "6QNAK9n6Eh"
+  },
+  "properties": [
+    {
+      "identifier": "PH",
+      "name": "PH值",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "max": "14",
+          "min": "0",
+          "step": "0.01",
+          "unit": ""
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "TDS",
+      "name": "总溶解固体量",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "max": "5000",
+          "min": "0",
+          "step": "1",
+          "unit": "百万分率 / ppm"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "Temperature",
+      "name": "温度",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "max": "130",
+          "min": "-6",
+          "step": "0.1",
+          "unit": "摄氏度 / °C"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "Turbidity",
+      "name": "浊度",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "max": "400",
+          "min": "0",
+          "step": "0.1",
+          "unit": "NTU"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "Turbidity_state",
+      "name": "浊度状况",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "",
+      "dataType": {
+        "type": "enum",
+        "specs": {
+          "1": "EXCELLENT",
+          "2": "GOOD",
+          "3": "MODERATE",
+          "4": "POOR"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    }
+  ],
+  "events": [],
+  "services": [],
+  "combs": []
+}
